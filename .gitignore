@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+
+# Generated previews
+guide.html
+*_guide.html
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
